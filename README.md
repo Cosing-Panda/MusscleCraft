@@ -1,3 +1,4 @@
+MuscleCraft is a Fitness and Workout management app designed to help users build muscle, burn fat, and achieve their fitness goals. It helps users with Diet plans, Home workout, and build a healthier lifestyle.
 <img  width="200" alt="Splash screen" src="https://github.com/user-attachments/assets/d6338e1f-5514-4fa6-a0c4-670665dd8778" >
 <img width="200" alt="user login" src="https://github.com/user-attachments/assets/b314a244-9e25-417d-b070-d264704cd3fa">
 <img width="200" alt="Registration page" src="https://github.com/user-attachments/assets/7c38f970-876c-4f24-bfbc-087d10da0ae7">
